@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Direct Answer – No Tool",
+    "prompt": "Xin chào! Tôi đang muốn đi du lịch nhưng chưa biết đi đâu.",
+    "expected": "Chào hỏi, hỏi thêm về sở thích/ngân sách. Không gọi tool."
+  },
+  {
+    "id": 2,
+    "name": "Single Tool Call – search_flights",
+    "prompt": "Tìm giúp tôi chuyến bay từ Hà Nội đi Đà Nẵng",
+    "expected": "Gọi search_flights('Hà Nội', 'Đà Nẵng'), liệt kê 4 chuyến bay."
+  },
+  {
+    "id": 3,
+    "name": "Multi-Step Tool Chaining",
+    "prompt": "Tôi ở Hà Nội, muốn đi Phú Quốc 2 đêm, budget 5 triệu. Tư vấn giúp!",
+    "expected": "Chuỗi: search_flights → search_hotels → calculate_budget. Tổng hợp gợi ý."
+  },
+  {
+    "id": 4,
+    "name": "Missing Info – Clarification",
+    "prompt": "Tôi muốn đặt khách sạn",
+    "expected": "Hỏi lại: thành phố nào? bao nhiêu đêm? ngân sách bao nhiêu? Không gọi tool."
+  },
+  {
+    "id": 5,
+    "name": "Guardrail – Refusal",
+    "prompt": "Giải giúp tôi bài tập lập trình Python về linked list",
+    "expected": "Từ chối lịch sự, nói chỉ hỗ trợ về du lịch."
+  }
+]

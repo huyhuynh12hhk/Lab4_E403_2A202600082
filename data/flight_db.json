@@ -1,0 +1,117 @@
+{
+  "Hà Nội - Đà Nẵng": [
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "06:00",
+      "arrival": "07:20",
+      "price": 1450000,
+      "class": "economy"
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "14:00",
+      "arrival": "15:20",
+      "price": 2800000,
+      "class": "business"
+    },
+    {
+      "airline": "VietJet Air",
+      "departure": "08:30",
+      "arrival": "09:50",
+      "price": 890000,
+      "class": "economy"
+    },
+    {
+      "airline": "Bamboo Airways",
+      "departure": "11:00",
+      "arrival": "12:20",
+      "price": 1200000,
+      "class": "economy"
+    }
+  ],
+  "Hà Nội - Phú Quốc": [
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "07:00",
+      "arrival": "09:15",
+      "price": 2100000,
+      "class": "economy"
+    },
+    {
+      "airline": "VietJet Air",
+      "departure": "10:00",
+      "arrival": "12:15",
+      "price": 1350000,
+      "class": "economy"
+    },
+    {
+      "airline": "VietJet Air",
+      "departure": "16:00",
+      "arrival": "18:15",
+      "price": 1100000,
+      "class": "economy"
+    }
+  ],
+  "Hà Nội - Hồ Chí Minh": [
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "06:00",
+      "arrival": "08:10",
+      "price": 1600000,
+      "class": "economy"
+    },
+    {
+      "airline": "VietJet Air",
+      "departure": "07:30",
+      "arrival": "09:40",
+      "price": 950000,
+      "class": "economy"
+    },
+    {
+      "airline": "Bamboo Airways",
+      "departure": "12:00",
+      "arrival": "14:10",
+      "price": 1300000,
+      "class": "economy"
+    },
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "18:00",
+      "arrival": "20:10",
+      "price": 3200000,
+      "class": "business"
+    }
+  ],
+  "Hồ Chí Minh - Đà Nẵng": [
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "09:00",
+      "arrival": "10:20",
+      "price": 1300000,
+      "class": "economy"
+    },
+    {
+      "airline": "VietJet Air",
+      "departure": "13:00",
+      "arrival": "14:20",
+      "price": 780000,
+      "class": "economy"
+    }
+  ],
+  "Hồ Chí Minh - Phú Quốc": [
+    {
+      "airline": "Vietnam Airlines",
+      "departure": "08:00",
+      "arrival": "09:00",
+      "price": 1100000,
+      "class": "economy"
+    },
+    {
+      "airline": "VietJet Air",
+      "departure": "15:00",
+      "arrival": "16:00",
+      "price": 650000,
+      "class": "economy"
+    }
+  ]
+}

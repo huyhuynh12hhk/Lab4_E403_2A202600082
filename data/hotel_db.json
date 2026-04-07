@@ -1,0 +1,112 @@
+{
+  "Đà Nẵng": [
+    {
+      "name": "Mường Thanh Luxury",
+      "city": "Đà Nẵng",
+      "stars": 5,
+      "price_per_night": 1800000,
+      "area": "Mỹ Khê",
+      "rating": 4.5
+    },
+    {
+      "name": "Sala Danang Beach",
+      "city": "Đà Nẵng",
+      "stars": 4,
+      "price_per_night": 1200000,
+      "area": "Mỹ Khê",
+      "rating": 4.3
+    },
+    {
+      "name": "Fivitel Danang",
+      "city": "Đà Nẵng",
+      "stars": 3,
+      "price_per_night": 650000,
+      "area": "Sơn Trà",
+      "rating": 4.1
+    },
+    {
+      "name": "Memory Hostel",
+      "city": "Đà Nẵng",
+      "stars": 2,
+      "price_per_night": 250000,
+      "area": "Hải Châu",
+      "rating": 4.6
+    },
+    {
+      "name": "Christina's Homestay",
+      "city": "Đà Nẵng",
+      "stars": 2,
+      "price_per_night": 350000,
+      "area": "An Thượng",
+      "rating": 4.7
+    }
+  ],
+  "Phú Quốc": [
+    {
+      "name": "Vinpearl Resort",
+      "city": "Phú Quốc",
+      "stars": 5,
+      "price_per_night": 3500000,
+      "area": "Bãi Dài",
+      "rating": 4.4
+    },
+    {
+      "name": "Sol by Melia",
+      "city": "Phú Quốc",
+      "stars": 4,
+      "price_per_night": 1500000,
+      "area": "Bãi Trường",
+      "rating": 4.2
+    },
+    {
+      "name": "Lahana Resort",
+      "city": "Phú Quốc",
+      "stars": 3,
+      "price_per_night": 800000,
+      "area": "Dương Đông",
+      "rating": 4.0
+    },
+    {
+      "name": "9Station Hostel",
+      "city": "Phú Quốc",
+      "stars": 2,
+      "price_per_night": 200000,
+      "area": "Dương Đông",
+      "rating": 4.5
+    }
+  ],
+  "Hồ Chí Minh": [
+    {
+      "name": "Rex Hotel",
+      "city": "Hồ Chí Minh",
+      "stars": 5,
+      "price_per_night": 2800000,
+      "area": "Quận 1",
+      "rating": 4.3
+    },
+    {
+      "name": "Liberty Central",
+      "city": "Hồ Chí Minh",
+      "stars": 4,
+      "price_per_night": 1400000,
+      "area": "Quận 1",
+      "rating": 4.1
+    },
+    {
+      "name": "Cochin Zen Hotel",
+      "city": "Hồ Chí Minh",
+      "stars": 3,
+      "price_per_night": 550000,
+      "area": "Quận 3",
+      "rating": 4.4
+    },
+    {
+      "name": "The Common Room",
+      "city": "Hồ Chí Minh",
+      "stars": 2,
+      "price_per_night": 180000,
+      "area": "Quận 1",
+      "rating": 4.6
+    }
+  ]
+}
